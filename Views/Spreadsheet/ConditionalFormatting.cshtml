@@ -1,0 +1,177 @@
+@using Syncfusion.EJ2
+
+@section ControlsSection{
+    <div class="control-section">
+        <ejs-spreadsheet id="spreadsheet" openUrl="ConditionalFormatOpen" saveUrl="ConditionalFormatSave" created="createdHandler">
+            <e-spreadsheet-sheets>
+                <e-spreadsheet-sheet name="Inventory List">
+                    <e-spreadsheet-rows>
+                        <e-spreadsheet-row height=30>
+                            <e-spreadsheet-cells>
+                                <e-spreadsheet-cell index=1 value="Inventory List"></e-spreadsheet-cell>
+                            </e-spreadsheet-cells>
+                        </e-spreadsheet-row>
+                        <e-spreadsheet-row index=19>
+                            <e-spreadsheet-cells>
+                                <e-spreadsheet-cell index=5 value="Total Purchase Price"></e-spreadsheet-cell>
+                            </e-spreadsheet-cells>
+                        </e-spreadsheet-row>
+                        <e-spreadsheet-row index=20>
+                            <e-spreadsheet-cells>
+                                <e-spreadsheet-cell index=5 value="Total Selling Price"></e-spreadsheet-cell>
+                            </e-spreadsheet-cells>
+                        </e-spreadsheet-row>
+                        <e-spreadsheet-row index=21>
+                            <e-spreadsheet-cells>
+                                <e-spreadsheet-cell index=5 value="Total Profits in 2019"></e-spreadsheet-cell>
+                            </e-spreadsheet-cells>
+                        </e-spreadsheet-row>
+                        <e-spreadsheet-row index=22>
+                            <e-spreadsheet-cells>
+                                <e-spreadsheet-cell index=5 value="Total Profits in 2020"></e-spreadsheet-cell>
+                            </e-spreadsheet-cells>
+                        </e-spreadsheet-row>
+                    </e-spreadsheet-rows>
+                    <e-spreadsheet-ranges>
+                        <e-spreadsheet-range dataSource="@ViewData["ConditionalFormattingData"]" startCell="A2"></e-spreadsheet-range>
+                    </e-spreadsheet-ranges>
+                    <e-spreadsheet-conditionalformats>
+                        <e-spreadsheet-conditionalformat type="GYRColorScale" range="C3:C18"></e-spreadsheet-conditionalformat>
+                        <e-spreadsheet-conditionalformat type="LessThan" cFColor="RedFT" value="8-8-2019" range="G3:G18"></e-spreadsheet-conditionalformat>
+                    </e-spreadsheet-conditionalformats>
+					<e-spreadsheet-columns>
+						<e-spreadsheet-column width="100"></e-spreadsheet-column>
+						<e-spreadsheet-column width="158"></e-spreadsheet-column>
+						<e-spreadsheet-column width="72"></e-spreadsheet-column>
+						<e-spreadsheet-column width="113"></e-spreadsheet-column>
+						<e-spreadsheet-column width="113"></e-spreadsheet-column>
+						<e-spreadsheet-column width="77"></e-spreadsheet-column>
+						<e-spreadsheet-column width="97"></e-spreadsheet-column>
+						<e-spreadsheet-column width="73"></e-spreadsheet-column>
+					</e-spreadsheet-columns>
+                </e-spreadsheet-sheet>
+            </e-spreadsheet-sheets>
+        </ejs-spreadsheet>
+    </div>
+}
+
+@section Meta{
+                    <meta name="description" content="This example demonstrates the Conditional Formatting in ASP.NET Core Spreadsheet control. Explore here for more details."/>
+                }
+
+@section ActionDescription{
+    <div id="action-description">
+        <p>
+            This sample demonstrates about the conditional formatting features like highlight cell rules, data bars, color scales, icon sets, and formula based conditional formatting by using the inventory list details.
+        </p>
+    </div>
+}
+
+@section Description{
+	<div id="description">
+		<p>
+			This feature allows you to format a cell or range of cells based on the conditions applied. You can enable or disable conditional formats by using the <code>allowConditionalFormat</code> property.
+		</p>
+		<p>
+			In this sample, we have applied conditional formatting color scales in Quantity column, data bars in Purchase price and selling price column, highlight cell rules in last updated column, rating icon sets applied in rating column, and formula-based conditional formatting in the rating column by using the <code>conditionalFormat</code> method and <code>conditionalFormats</code> property in sheets model.
+		</p>
+		<p>
+			In the Profit column, we have applied conditional formatting custom format. Using the support you can set cell styles like color, background color, font style, font weight and underline etc.
+		</p>
+        <p>
+            This sample also demonstrates the Text Overflow feature. The profit calculations in cell `F20:F23` contain lengthy text that extends across adjacent empty cells,
+            showcasing text overflow behavior and improving content visibility without requiring column resizing.
+        </p>
+        <p><strong>Key Features</strong></p>
+        <ul>
+            <li>
+                <strong>Conditional formatting</strong> - Automatically apply visual formatting to cells and ranges based on predefined rules and data conditions.
+            </li>
+            <li>
+                <strong>Highlight cell rules</strong> - Identify important values using conditions such as greater than, less than, between, duplicates, unique values, and text-based criteria.
+            </li>
+            <li>
+                <strong>Data bars</strong> -  Display in-cell data bars to visually compare numeric values and identify trends across a range.
+            </li>
+            <li>
+                <strong>Color scales</strong> -  Use two-color and three-color gradients to highlight value distributions and emphasize data patterns.
+            </li>
+            <li>
+                <strong>Icon sets</strong> - Represent data states and performance indicators using visual icons such as arrows, ratings, symbols, and traffic lights.
+            <li>
+                <strong>Custom formatting styles</strong> - Apply customized font, color, background, and text styling based on conditional formatting rules.
+            </li>
+            <li>
+                <strong>Dynamic data visualization</strong> - Improve data analysis and decision-making by automatically updating formatting when worksheet values change.
+            </li>
+            <li>
+                <strong>Formula-based conditional formatting</strong> - Use custom formulas to apply formatting when specified conditions evaluate to TRUE.
+            </li>
+            <li>
+                <strong>Text Overflow</strong> - Display long text across adjacent empty cells without truncation.
+            </li>
+        </ul>
+		<p>
+			Learn how to apply conditional formatting rules such as highlight cell rules, data bars, color scales, icon sets, and formula-based conditional formatting as demonstrated in this sample.
+        </p>
+        <p><strong>Documentation Links</strong></p>
+        <ul>
+            <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/formatting#conditional-formatting">Conditional Formatting</a></li>
+            <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/formatting#color-scales">Color Scales</a></li>
+            <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/formatting#data-bars">Data Bars</a></li>
+            <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/formatting#icon-sets">Icon Sets</a></li>
+            <li><a target="_blank" href="https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/formatting#text-overflow">Text Overflow</a></li>
+        </ul>
+        <p><strong>More Resource</strong></p>
+        <ul>
+            <li><a target="_blank" href="https://www.syncfusion.com/spreadsheet-editor-sdk/asp-net-core-spreadsheet-editor">ASP.NET CORE Spreadsheet Editor Overview</a></li>
+        </ul>
+	</div>
+}
+
+<script>
+    function createdHandler() {
+        var excelObj = this;
+        excelObj.merge('A1:H1');
+        excelObj.cellFormat({ fontWeight: 'bold', textAlign: 'center' }, 'A2:H2');
+        excelObj.cellFormat({ fontWeight: 'bold', textAlign: 'center', verticalAlign: 'middle', fontSize: '13pt' }, 'A1:H1');
+		excelObj.numberFormat('$#,##0.00', 'D3:F18');
+        excelObj.numberFormat('m/d/yyyy', 'G3:G18');
+        excelObj.conditionalFormat({ type: 'BlueDataBar', range: 'D3:D18' });
+		excelObj.conditionalFormat({ type: 'GreenDataBar', range: 'E3:E18' });
+        excelObj.conditionalFormat({ type: 'ThreeStars', range: 'H3:H18' });
+		excelObj.conditionalFormat({ type: "Top10Items", value: '1', format: { style: { color: '#ffffff', backgroundColor: '#009999',
+            fontWeight: 'bold' } }, range: 'F3:F18' });
+		excelObj.conditionalFormat({ type: "Bottom10Items", value: '1', format: { style: { color: '#ffffff', backgroundColor: '#c68d53',
+            fontWeight: 'bold' } }, range: 'F3:F18' });
+        excelObj.conditionalFormat({ type: "Formula", value: '=H3>=4.5', cFColor: 'GreenFT', range: 'H3:H18' });
+        // Text overflow
+        excelObj.cellFormat({ fontWeight: 'bold' }, 'F20:H23');
+        excelObj.updateCell({ formula: '=SUM(D3:D18)' }, 'H20');
+        excelObj.updateCell({ formula: '=SUM(E3:E18)' }, 'H21');
+        excelObj.updateCell({ formula: '=SUMIFS(F3:F18,G3:G18,">="&DATE(2019,1,1),G3:G18,"<"&DATE(2020,1,1))' }, 'H22');
+        excelObj.updateCell({ formula: '=SUMIFS(F3:F18,G3:G18,">="&DATE(2020,1,1),G3:G18,"<"&DATE(2021,1,1))' }, 'H23');
+        excelObj.numberFormat('$#,##0.00', 'H20:H23');
+    }
+</script>
+
+@*custom code start*@
+
+<style>
+    .control-section {
+        height: calc(100vh - 230px);
+        min-height: 550px;
+    }
+
+    #sb-content .e-spreadsheet .e-tab .e-tab-text {
+        display: inherit;
+    }
+</style>
+
+@*custom code end*@
+@section Title{
+                    <title>ASP.NET Core Spreadsheet Conditional Formatting Example - Syncfusion Demos </title> 
+                }
+@section Header{
+                    <h1 class='sb-sample-text'>Example of Conditional Formatting in ASP.NET Core Spreadsheet Control</h1>
+                }
