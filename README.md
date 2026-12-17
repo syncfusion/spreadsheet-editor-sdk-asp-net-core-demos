@@ -2,6 +2,48 @@
 
 This repository contains demo samples for the [Syncfusion® ASP.NET Core Spreadsheet](https://document.syncfusion.com/demos/spreadsheet-editor/asp-net-core/spreadsheet/defaultfunctionalities#/tailwind3) control. It serves as a comprehensive reference to explore various features and understand the usage of [Syncfusion Spreadsheet APIs](https://help.syncfusion.com/cr/aspnetmvc-js2/syncfusion.ej2.spreadsheet.spreadsheet.html).
 
+## Prerequisites
+
+- Install the .NET SDK for the version of the project you want to run. Check installed SDKs with `dotnet --list-sdks`.
+- Package restore requires access to NuGet.org.
+- Provide a valid Syncfusion license key in the root-level `SyncfusionLicense.txt`. The application registers this key when it starts.
+
+## Build and run
+
+Run these commands from the repository root in PowerShell. Choose one project; the build command restores NuGet packages automatically, and the run command starts the project without rebuilding.
+
+### .NET 8
+
+```powershell
+dotnet build .\EJ2CoreSampleBrowser_NET8.sln
+dotnet run --no-build --project .\EJ2CoreSampleBrowser_NET8.csproj
+```
+
+### .NET 9
+
+```powershell
+dotnet build .\EJ2CoreSampleBrowser_NET9.sln
+dotnet run --no-build --project .\EJ2CoreSampleBrowser_NET9.csproj
+```
+
+### .NET 10
+
+```powershell
+dotnet build .\EJ2CoreSampleBrowser_NET10.sln
+dotnet run --no-build --project .\EJ2CoreSampleBrowser_NET10.csproj
+```
+
+### .NET 11
+
+```powershell
+dotnet build .\EJ2CoreSampleBrowser_NET11.sln
+dotnet run --no-build --project .\EJ2CoreSampleBrowser_NET11.csproj
+```
+
+The configured launch profile opens the sample at [http://localhost:61596/spreadsheet/defaultfunctionalities](http://localhost:61596/spreadsheet/defaultfunctionalities). Stop the application with `Ctrl+C`.
+
+To build without running, use the matching `dotnet build` command above. To run and let .NET build automatically, omit `--no-build` from the `dotnet run` command.
+
 ## Feature Demos
 
 The following features are showcased in this repository:
@@ -47,5 +89,5 @@ The Syncfusion<sup>&reg;</sup> license that contains the terms and conditions ca
 
 ## See Also
 
-- [Spreadsheet ASP.NET MVC Documentation](https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/getting-started-core)
+- [Spreadsheet ASP.NET Core Documentation](https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/getting-started-core)
 - [Spreadsheet ASP.NET MVC API Reference](https://help.syncfusion.com/cr/aspnetcore-js2/syncfusion.ej2.spreadsheet.spreadsheet.html)
