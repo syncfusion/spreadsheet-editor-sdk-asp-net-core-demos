@@ -82,6 +82,7 @@
         <p><strong>Key Features</strong></p>
         <ul>
             <li><strong>Built-in formulas</strong> -  Perform calculations using a comprehensive set of Excel-compatible formulas and functions for mathematical, statistical, logical, text, and date operations.</li>
+            <li><strong>Formula assistance</strong> - View Excel-like function suggestions, descriptions, syntax information, and argument details while entering formulas or through the Insert Function dialog.</li>
             <li><strong>Named ranges</strong> - Define meaningful names for cell ranges and use them in formulas to improve readability and simplify maintenance.</li>
             <li><strong>Automatic recalculation</strong> - Automatically updates formula results whenever dependent cell values change, ensuring calculations remain accurate.</li>
             <li><strong>Custom formulas</strong> - Create and use user-defined formulas to support application-specific calculation requirements.</li>
@@ -104,7 +105,7 @@
 
 <script>
     function createdHandler() {
-        this.cellFormat({ fontWeight: 'bold', backgroundColor: '#279377', color: '#fff', textAlign: 'center', fontSize: '14px' }, 'A1:F1');
+        this.cellFormat({ fontWeight: 'bold', backgroundColor: '#177A61', color: '#FFFFFF', textAlign: 'center', fontSize: '14px' }, 'A1:F1');
         this.cellFormat({ backgroundColor: '#F2F2F2' }, 'A2:F11');
         this.cellFormat({ fontWeight: 'bold', backgroundColor: '#EEEEEE' }, 'A12:F15');
         this.numberFormat('0.00', 'F2:F11');

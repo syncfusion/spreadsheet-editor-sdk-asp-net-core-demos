@@ -121,8 +121,6 @@ wwwroot/styles/fluent2.css:aws-access-token:1697
 wwwroot/styles/highcontrast.css:aws-access-token:554
 wwwroot/styles/material3-dark.css:aws-access-token:701
 wwwroot/styles/material3.css:aws-access-token:757
-wwwroot/styles/bootstrap-dark.css:aws-access-token:554
-wwwroot/styles/bootstrap.css:aws-access-token:554
 wwwroot/styles/bootstrap5-dark.css:aws-access-token:554
 wwwroot/styles/bootstrap5.3-dark.css:aws-access-token:942
 wwwroot/styles/bootstrap5.3.css:aws-access-token:1238
@@ -136,3 +134,12 @@ wwwroot/styles/material3-dark.css:aws-access-token:708
 wwwroot/styles/material3.css:aws-access-token:771
 wwwroot/styles/tailwind3-dark.css:aws-access-token:1044
 wwwroot/styles/tailwind3.css:aws-access-token:1456
+wwwroot/styles/fluent2.css:aws-access-token:1720
+wwwroot/styles/bootstrap-dark.css:aws-access-token:554
+wwwroot/styles/bootstrap.css:aws-access-token:554
+wwwroot/styles/material3.css:aws-access-token:773
+wwwroot/styles/tailwind3.css:aws-access-token:1457
+wwwroot/styles/tailwind3-dark.css:aws-access-token:1045
+
+/* Ignored false leaks in minified ej2.min.js (Syncfusion library) */
+wwwroot/scripts/ej2.min.js:generic-api-key:1

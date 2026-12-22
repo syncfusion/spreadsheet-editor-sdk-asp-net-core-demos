@@ -17,18 +17,18 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="8.0.15" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.15" />
-    <PackageReference Include="Syncfusion.AspNetCore.Base" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Navigations" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Popups" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.DropDowns" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Lists" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Notifications" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Buttons" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Spreadsheet" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.AspNetCore.Themes" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.Licensing" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.XlsIORenderer.Net.Core" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.EJ2.Spreadsheet.AspNet.Core" Version="35.2.12" />
+    <PackageReference Include="Syncfusion.AspNetCore.Base" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Navigations" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Popups" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.DropDowns" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Lists" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Notifications" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Buttons" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Spreadsheet" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.AspNetCore.Themes" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.Licensing" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.XlsIORenderer.Net.Core" Version="36.1.28" />
+    <PackageReference Include="Syncfusion.EJ2.Spreadsheet.AspNet.Core" Version="36.1.28" />
     <PackageReference Include="System.Net.Http" Version="4.3.4" />
     <PackageReference Include="System.Text.RegularExpressions" Version="4.3.1" />
   </ItemGroup>

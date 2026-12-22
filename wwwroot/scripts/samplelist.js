@@ -17,6 +17,7 @@ window.samplesList = [
         "order": 0,
         "parentId": "00",
         "uid": "00000",
+        "type": "update",
         "sourceFiles": [
           {
             "displayName": "DefaultFunctionalities.cshtml",
@@ -37,6 +38,7 @@ window.samplesList = [
         "order": 0,
         "parentId": "00",
         "uid": "00001",
+        "type": "update",
         "sourceFiles": [
           { "displayName": "Formula.cshtml", "path": "../Views/Spreadsheet/Formula.cshtml" },
           {
@@ -140,14 +142,35 @@ window.samplesList = [
         ]
       },
       {
-        "url": "CellDataBinding",
-        "name": "Cell Data Binding",
-        "category": "Data Binding",
+        "url": "ParsingAndSerialization",
+        "name": "Parsing and Serialization",
+        "category": "Open and Save",
+        "type": "update",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
         "order": 2,
         "parentId": "00",
         "uid": "00007",
+        "sourceFiles": [
+          {
+            "displayName": "ParsingAndSerialization.cshtml",
+            "path": "../Views/Spreadsheet/ParsingAndSerialization.cshtml"
+          },
+          {
+            "displayName": "ParsingAndSerializationController.cs",
+            "path": "../Controllers/Spreadsheet/ParsingAndSerializationController.cs"
+          }
+        ]
+      },
+      {
+        "url": "CellDataBinding",
+        "name": "Cell Data Binding",
+        "category": "Data Binding",
+        "component": "Spreadsheet",
+        "dir": "Spreadsheet",
+        "order": 3,
+        "parentId": "00",
+        "uid": "00008",
         "sourceFiles": [
           {
             "displayName": "CellDataBinding.cshtml",
@@ -165,9 +188,9 @@ window.samplesList = [
         "category": "Data Binding",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 2,
+        "order": 3,
         "parentId": "00",
-        "uid": "00008",
+        "uid": "00009",
         "sourceFiles": [
           {
             "displayName": "RemoteDataBinding.cshtml",
@@ -185,9 +208,9 @@ window.samplesList = [
         "category": "Formatting",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 3,
+        "order": 4,
         "parentId": "00",
-        "uid": "00009",
+        "uid": "00010",
         "type": "update",
         "sourceFiles": [
           {
@@ -206,9 +229,9 @@ window.samplesList = [
         "category": "Formatting",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 3,
+        "order": 4,
         "parentId": "00",
-        "uid": "000010",
+        "uid": "000011",
         "sourceFiles": [
           {
             "displayName": "NumberFormatting.cshtml",
@@ -226,10 +249,9 @@ window.samplesList = [
         "category": "Formatting",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 3,
-        "type": "update",
+        "order": 4,
         "parentId": "00",
-        "uid": "000011",
+        "uid": "000012",
         "sourceFiles": [
           {
             "displayName": "ConditionalFormatting.cshtml",
@@ -247,9 +269,9 @@ window.samplesList = [
         "category": "Data Analysis",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 4,
+        "order": 5,
         "parentId": "00",
-        "uid": "000012",
+        "uid": "000013",
         "sourceFiles": [
           {
             "displayName": "SortingFiltering.cshtml",
@@ -265,11 +287,12 @@ window.samplesList = [
         "url": "Chart",
         "name": "Chart",
         "category": "Data Visualization",
+        "type": "update",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 5,
+        "order": 6,
         "parentId": "00",
-        "uid": "000013",
+        "uid": "000014",
         "sourceFiles": [
           { "displayName": "Chart.cshtml", "path": "../Views/Spreadsheet/Chart.cshtml" },
           {
@@ -284,9 +307,9 @@ window.samplesList = [
         "category": "Illustrations",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 6,
+        "order": 7,
         "parentId": "00",
-        "uid": "000014",
+        "uid": "000015",
         "sourceFiles": [
           { "displayName": "Image.cshtml", "path": "../Views/Spreadsheet/Image.cshtml" },
           {
@@ -296,14 +319,53 @@ window.samplesList = [
         ]
       },
       {
+        "url": "Shape",
+        "name": "Shapes",
+        "category": "Illustrations",
+        "component": "Spreadsheet",
+        "dir": "Spreadsheet",
+        "order": 7,
+        "parentId": "00",
+        "type": "new",
+        "uid": "000016",
+        "sourceFiles": [
+          { "displayName": "Shape.cshtml", "path": "../Views/Spreadsheet/Shape.cshtml" },
+          {
+            "displayName": "ShapeController.cs",
+            "path": "../Controllers/Spreadsheet/ShapeController.cs"
+          }
+        ]
+      },
+      {
+        "url": "FormControls",
+        "name": "Form Controls",
+        "category": "User Interactions",
+        "component": "Spreadsheet",
+        "dir": "Spreadsheet",
+        "order": 8,
+        "parentId": "00",
+        "uid": "000017",
+        "type": "new",
+        "sourceFiles": [
+          {
+            "displayName": "FormControls.cshtml",
+            "path": "../Views/Spreadsheet/FormControls.cshtml"
+          },
+          {
+            "displayName": "FormControlsController.cs",
+            "path": "../Controllers/Spreadsheet/FormControlsController.cs"
+          }
+        ]
+      },
+      {
         "url": "CellTemplates",
         "name": "Cell Templates",
         "category": "Templates",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 7,
+        "order": 9,
         "parentId": "00",
-        "uid": "000015",
+        "uid": "000018",
         "sourceFiles": [
           {
             "displayName": "CellTemplates.cshtml",
@@ -321,9 +383,9 @@ window.samplesList = [
         "category": "Review",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 8,
+        "order": 10,
         "parentId": "00",
-        "uid": "000016",
+        "uid": "000019",
         "sourceFiles": [
           { "displayName": "Comment.cshtml", "path": "../Views/Spreadsheet/Comment.cshtml" },
           {
@@ -338,9 +400,9 @@ window.samplesList = [
         "category": "Review",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 8,
+        "order": 10,
         "parentId": "00",
-        "uid": "000017",
+        "uid": "000020",
         "sourceFiles": [
           { "displayName": "Notes.cshtml", "path": "../Views/Spreadsheet/Notes.cshtml" },
           {
@@ -355,9 +417,9 @@ window.samplesList = [
         "category": "Printing",
         "component": "Spreadsheet",
         "dir": "Spreadsheet",
-        "order": 9,
+        "order": 11,
         "parentId": "00",
-        "uid": "000018",
+        "uid": "000021",
         "sourceFiles": [
           { "displayName": "Print.cshtml", "path": "../Views/Spreadsheet/Print.cshtml" },
           {

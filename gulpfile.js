@@ -422,7 +422,7 @@ gulp.task('aspcore-documentprocessing-build', async function (done) {
   var appName;
   // Restore/Publish workflow
  if (projectName) {
-    appName = projectName === 'EJ2CoreSampleBrowser_NET8.csproj' ? `${sdkName}80` : (projectName === 'EJ2CoreSampleBrowser_NET9.csproj' ? `${sdkName}90` : (projectName === 'EJ2CoreSampleBrowser_NET10.csproj' ? `${sdkName}10` : `${sdkName}11`));
+    appName = projectName === 'EJ2CoreSampleBrowser_NET8.csproj' ? `${sdkName}80` : (projectName === 'EJ2CoreSampleBrowser_NET10.csproj' ? `${sdkName}10` : `${sdkName}11`);
     appName = isHotfixBranch ? appName + '_hotfix': (isReleaseBranch ? appName + '_release' : appName)
     restore = shelljs.exec(`dotnet restore "${projectName}"`, { silent: false });
     publish = shelljs.exec(

@@ -118,7 +118,7 @@
         </p>
         <p>
             Additionally, <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/#richtext">rich text</a> formatting
-            like subscript and superscript are applied to emphasize parts of the data, improving readability and presentation.
+            like subscript and superscript are applied to emphasize parts of the data, with justify text alignment further improving readability and presentation.
         </p>
         <p>
             To improve performance, <a target="_blank" href="https://ej2.syncfusion.com/documentation/api/spreadsheet/index-default#suspendrefresh">suspendRefresh</a> method
@@ -167,7 +167,7 @@
         //Applying cell formatting dynamically using cellFormat method.
         this.cellFormat({ fontWeight: 'bold', backgroundColor: '#4b5366', color: '#ffffff', fontSize: '12pt' }, 'A1:I1');
         this.cellFormat({ fontWeight: 'bold', textIndent: '2pt' }, 'B2:B16');
-        this.cellFormat({ fontStyle: 'italic', textIndent: '2pt' }, 'E2:E16');
+        this.cellFormat({ textAlign: 'justify', fontStyle: 'italic', textIndent: '2pt' }, 'E2:E16');
         this.cellFormat({ textAlign: 'center', fontWeight: 'bold' }, 'G2:G16');
         this.cellFormat({ textAlign: 'center'}, 'H2:H16');
         this.cellFormat({ fontFamily: 'Helvetica New', verticalAlign: 'middle' }, 'A1:I16');
@@ -298,6 +298,9 @@
                 { text: ' | ', style: { color: '#808080' } },
                 { text: 'Signature Captured', style: { fontStyle: 'italic', color: '#2E8B57' } }
             ] }, 'H16');
+        this.merge('A18:I20', 'All');
+        this.updateCell({ value: 'Order Summary: Customer orders from multiple countries are recorded in this report, including product information, order dates, shipping addresses, delivery status, processing updates, order remarks, and freight charges. The data provides a consolidated view of order fulfillment activities, helping track shipment progress, monitor customer deliveries, and review logistics information associated with each transaction.' }, 'A18');
+        this.cellFormat({ textAlign: 'justify', fontFamily: 'Helvetica New' }, 'A18:I20');
         // Resumes rendering and applies all queued UI updates at once.
         this.resumeRefresh();
     }
@@ -308,16 +311,16 @@
                 //Applying cell formatting before rendering the particular cell
                 switch (args.cell.value) {
                     case 'Delivered':
-                        this.cellFormat({ color: '#10c469', textDecoration: 'line-through' }, args.address);
+                        this.cellFormat({ color: '#205107', textDecoration: 'line-through' }, args.address);
                         break;
                     case 'Shipped':
-                        this.cellFormat({ color: '#62c9e8' }, args.address);
+                        this.cellFormat({ color: '#01579B' }, args.address);
                         break;
                     case 'Pending':
-                        this.cellFormat({ color: '#FFC107', textDecoration: 'underline' }, args.address);
+                        this.cellFormat({ color: '#914C00', textDecoration: 'underline' }, args.address);
                         break;
                     case 'Cancelled':
-                        this.cellFormat({ color: '#ff5b5b' }, args.address);
+                        this.cellFormat({ color: '#B3261E' }, args.address);
                         break;
                 }
             }

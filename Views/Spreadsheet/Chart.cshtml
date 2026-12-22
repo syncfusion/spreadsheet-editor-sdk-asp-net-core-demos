@@ -9,7 +9,7 @@
 						<e-spreadsheet-row height=30>
 							<e-spreadsheet-cells>
 								<e-spreadsheet-cell value="Gross Domestic Product (in trillions)">
-									<e-spreadsheet-cellstyle backgroundColor="#e56590" color="#fff" fontWeight="Bold" textAlign="Center" verticalAlign="Middle"></e-spreadsheet-cellstyle>
+									<e-spreadsheet-cellstyle backgroundColor="#D21856" color="#F5F5F5" fontWeight="Bold" textAlign="Center" verticalAlign="Middle"></e-spreadsheet-cellstyle>
 								</e-spreadsheet-cell>
 							</e-spreadsheet-cells>
 						</e-spreadsheet-row>
@@ -63,7 +63,7 @@
             <li>
                 <strong>Chart visualization</strong> - Transform worksheet data into interactive visual representations for easier analysis and reporting.</li>
             <li>
-                <strong>Multiple chart types</strong> - Create column, bar, line, area, pie, and scatter charts to represent data in different ways.</li>
+                <strong>Multiple chart types</strong> - Create column, bar, line, area, pie, scatter, waterfall, and funnel charts to represent data in different ways.</li>
             </li>
             <li>
                  <strong>Dynamic data synchronization</strong> - Keep charts automatically synchronized with the underlying worksheet data source.
@@ -92,7 +92,7 @@
 <script>
     function createdHandler() {
         this.merge('A1:E1');
-		this.cellFormat({ backgroundColor: '#e56590', color: '#fff', fontWeight: 'bold', textAlign: 'center' }, 'A3:E3');
+		this.cellFormat({ backgroundColor: '#D21856', color: '#F5F5F5', fontWeight: 'bold', textAlign: 'center' }, 'A3:E3');
 		this.numberFormat('$#,##0.00', 'B4:E10');
 		this.selectRange("A1");
     }
