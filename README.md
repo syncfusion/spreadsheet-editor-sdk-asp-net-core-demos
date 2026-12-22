@@ -49,3 +49,5 @@ The Syncfusion<sup>&reg;</sup> license that contains the terms and conditions ca
 
 - [Spreadsheet ASP.NET MVC Documentation](https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/getting-started-core)
 - [Spreadsheet ASP.NET MVC API Reference](https://help.syncfusion.com/cr/aspnetcore-js2/syncfusion.ej2.spreadsheet.spreadsheet.html)
+
+<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-12-22 at precisely 14:01:45 EST.</p>
