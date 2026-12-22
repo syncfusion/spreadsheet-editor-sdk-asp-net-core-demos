@@ -1,4 +1,4 @@
-# Spreadsheet ASP.NET Core Sample Browser
+﻿# Spreadsheet ASP.NET Core Sample Browser
 
 This repository contains demo samples for the [Syncfusion® ASP.NET Core Spreadsheet](https://document.syncfusion.com/demos/spreadsheet-editor/asp-net-core/spreadsheet/defaultfunctionalities#/tailwind3) control. It serves as a comprehensive reference to explore various features and understand the usage of [Syncfusion Spreadsheet APIs](https://help.syncfusion.com/cr/aspnetmvc-js2/syncfusion.ej2.spreadsheet.spreadsheet.html).
 
@@ -50,4 +50,4 @@ The Syncfusion<sup>&reg;</sup> license that contains the terms and conditions ca
 - [Spreadsheet ASP.NET MVC Documentation](https://help.syncfusion.com/document-processing/excel/spreadsheet/asp-net-core/getting-started-core)
 - [Spreadsheet ASP.NET MVC API Reference](https://help.syncfusion.com/cr/aspnetcore-js2/syncfusion.ej2.spreadsheet.spreadsheet.html)
 
-<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-12-22 at precisely 14:01:45 EST.</p>
+<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-12-22 at precisely 12:36:26 EST.</p>
